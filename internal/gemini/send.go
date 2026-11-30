@@ -202,7 +202,7 @@ func (s *Session) Send(prompt string) error {
 	s.Logf("send button unavailable; using Enter fallback")
 	// Fallback: Enter key. Some composers need keydown events.
 	_, _ = s.Page.Eval(`() => {
-      const el = document.querySelector("div.gm-cmc-content-editable, div[contenteditable='true'][role='textbox'], div[contenteditable='true']");
+      const el = document.querySelector("div.ql-editor, div[contenteditable='true'][role='textbox'], div[contenteditable='true']");
       if (!el) return false;
       el.focus();
       el.dispatchEvent(new KeyboardEvent("keydown", {key:"Enter", code:"Enter", bubbles:true}));
