@@ -65,7 +65,7 @@ func CleanText(raw string) string {
 		"more": true, "more actions": true, "scroll to bottom": true, "read aloud": true, "hide": true,
 		"thumbs up": true, "thumbs down": true, "good response": true, "bad response": true,
 		"like this image": true, "dislike this image": true, "continue generating": true,
-		"new chat": true,
+		"new chat":    true,
 		"gemini said": true, "you said": true, "model response": true, "user query": true,
 		"thinking": true, "think": true, "latest response": true,
 		"generated image 1": true, "generated image 2": true,

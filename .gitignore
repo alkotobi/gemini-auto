@@ -17,6 +17,9 @@ token*.txt
 *.test
 *.out
 
+# Throwaway CDP inspector
+cmd/inspect/
+
 # Editors
 .idea/
 .vscode/

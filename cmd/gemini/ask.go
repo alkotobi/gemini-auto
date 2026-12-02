@@ -19,7 +19,7 @@ Session/browser flags:
   --url URL              app URL (default https://gemini.google.com/app; also a share link)
   --profile DIR          Chrome profile directory (default data/gemini-profile)
   --chrome-path PATH     Chrome binary override
-  --cdp-port N           force CDP port (default: reuse state or first free in 9322-9372)
+  --cdp-port N           force CDP port (default: reuse state or first free in 9424-9474)
   --headed               show the Chrome window (default: headless)
   --headless             force headless Chrome
 

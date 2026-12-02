@@ -17,8 +17,8 @@ import (
 )
 
 const (
-	portRangeStart = 9322
-	portRangeEnd   = 9372
+	portRangeStart = 9424
+	portRangeEnd   = 9474
 	geminiURL      = "https://gemini.google.com/app"
 )
 
